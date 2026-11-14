@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arnoob Land</title>
+  <meta name="description" content="Arnoob Land: um jogo tranquilo de natureza para crianças. Ajude um coelhinho a transformar o jardim num lar de novo, faça amizade com 80 animais ao longo das estações, cuide de uma pequena fazenda e guarde moedas para a coroa dourada.">
+  <meta property="og:title" content="Arnoob Land">
+  <meta property="og:description" content="Um jogo tranquilo de natureza para crianças: faça amizade com os animais ao longo das estações, cuide de uma pequena fazenda e aprenda a contar e a guardar dinheiro.">
+  <meta property="og:image" content="https://arnoobland.github.io/images/feature-graphic.jpg">
+  <link rel="alternate" hreflang="ar" href="https://arnoobland.github.io/ar/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://arnoobland.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://arnoobland.github.io/">
+  <link rel="alternate" hreflang="fr" href="https://arnoobland.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://arnoobland.github.io/de/">
+  <link rel="alternate" hreflang="ja" href="https://arnoobland.github.io/ja/">
+  <link rel="alternate" hreflang="pt-BR" href="https://arnoobland.github.io/pt/">
+  <link rel="alternate" hreflang="ru" href="https://arnoobland.github.io/ru/">
+  <link rel="alternate" hreflang="es" href="https://arnoobland.github.io/es/">
+  <link rel="alternate" hreflang="x-default" href="https://arnoobland.github.io/">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <style>
+    :root {
+      --sky: #9fd3e6;
+      --hill: #6fa86a;
+      --hill-dark: #4e8a55;
+      --paper: #fbf5e8;
+      --paper-edge: #e3d6bd;
+      --ink: #6e503c;
+      --gold: #fac83c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Nunito", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(var(--sky) 0, #c8e6ef 380px, var(--hill) 380px, var(--hill-dark) 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    :lang(ar) body, body:lang(ar) { font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    nav.langs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin: 0 0 16px;
+    }
+    nav.langs a {
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(251, 245, 232, 0.75);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav.langs a[aria-current] {
+      background: var(--hill);
+      color: #fff;
+      font-weight: bold;
+    }
+    header { text-align: center; }
+    header img.logo {
+      width: 128px;
+      height: 128px;
+      filter: drop-shadow(0 6px 10px rgba(40, 60, 40, 0.25));
+    }
+    h1 {
+      margin: 8px 0 0;
+      font-size: 2.6rem;
+      color: #fffcf0;
+      text-shadow: 0 3px 0 #5f8f9e, 0 0 12px rgba(40, 80, 90, 0.35);
+    }
+    .tagline {
+      margin: 4px 0 24px;
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: var(--ink);
+    }
+    .card {
+      background: var(--paper);
+      border-radius: 22px;
+      box-shadow: 0 5px 0 var(--paper-edge), 0 10px 24px rgba(30, 50, 30, 0.18);
+      padding: 24px 24px 20px;
+      margin: 0 0 24px;
+    }
+    .banner {
+      display: block;
+      width: 100%;
+      border-radius: 16px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.35rem; }
+    p { margin: 0 0 12px; }
+    ul.features { list-style: none; padding: 0; margin: 0; }
+    ul.features li {
+      position: relative;
+      padding: 0 0 10px 0;
+      padding-inline-start: 30px;
+    }
+    ul.features li::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 4px;
+      top: 0.45em;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 2px 0 #cd9123;
+    }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .shots img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(30, 50, 30, 0.2);
+    }
+    .links { text-align: center; }
+    .button {
+      display: inline-block;
+      margin: 6px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--hill);
+      box-shadow: 0 4px 0 var(--hill-dark);
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .button:hover { background: #7cb877; }
+    .button.light {
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 4px 0 var(--paper-edge);
+      border: 2px solid var(--paper-edge);
+    }
+    footer {
+      text-align: center;
+      color: #eef6e6;
+      font-size: 0.9rem;
+    }
+    footer p { margin: 0 0 6px; }
+    @media (max-width: 600px) {
+      h1 { font-size: 2.1rem; }
+      .shots { grid-template-columns: repeat(2, 1fr); }
+      .card { padding: 20px 16px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="langs" aria-label="Idiomas">
+      <a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="../zh/index.html" hreflang="zh" lang="zh">中文（简体）</a>
+      <a href="../index.html" hreflang="en" lang="en">English</a>
+      <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a>
+      <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a>
+      <a href="../pt/index.html" hreflang="pt" lang="pt" aria-current="page">Português</a>
+      <a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a>
+      <a href="../es/index.html" hreflang="es" lang="es">Español</a>
+    </nav>
+    <header>
+      <img class="logo" src="../images/logo.png" alt="O coelhinho de Arnoob Land com uma coroa dourada">
+      <h1>Arnoob Land</h1>
+      <p class="tagline">Um jogo tranquilo de natureza para crianças</p>
+    </header>
+
+    <section class="card">
+      <img class="banner" src="../images/feature-graphic.jpg" alt="Um coelhinho de coroa num jardim de primavera, com flores, um lago com um pato e o título Arnoob Land">
+      <p>Um jardim tranquilo precisa da sua ajuda. Um coelhinho quer que ele volte a ser um lar, semente por semente. Plante flores, construa um lago, coloque comida e veja quem vem visitar. Cada estação traz novos amigos animais: abelhas e patos na primavera, tartarugas e beija-flores no verão, raposas e texugos no outono, corujas-das-neves e lontras no inverno.</p>
+      <ul class="features">
+        <li><strong>Tranquilo e suave:</strong> sem relógio, sem pontos para perder, sem nada em que falhar.</li>
+        <li><strong>Só sons da natureza:</strong> vento, água, chuva, pássaros e vozes de animais. Sem música.</li>
+        <li><strong>Quatro estações e 80 animais</strong> para fazer amizade, com animais dourados e momentos raros para descobrir.</li>
+        <li><strong>Olhe a lua:</strong> noite após noite ela muda de lua nova para lua cheia e volta, e as corujas adoram as noites de lua cheia.</li>
+        <li><strong>Tire fotos</strong> dos seus amigos animais para o seu álbum: cada foto vale uma moeda.</li>
+        <li><strong>Aprenda a cuidar dos amigos:</strong> repare no que cada animal precisa e construa a casa dele (um lago, uma pilha de troncos, um pé de frutinhas...) para os novos amigos chegarem mais cedo; realize os desejos deles, ajude dois amigos a brincar juntos, dê uma flor a um amigo e veja as amizades crescerem.</li>
+        <li><strong>Cuide de uma pequena fazenda:</strong> alimente as galinhas, cuide das abelhas e de uma cabra, colha maçãs, frutinhas e flores, e venda tudo na sua barraca movimentada da feira para os amigos que vêm comprar. O que você comprou pode ser vendido pela metade do preço, menos o lago, as plantas, as sementes e as árvores.</li>
+        <li><strong>Seja ajudante do jardim:</strong> arranque o mato, junte as folhas e tire a neve para o monte de adubo, que dá uma colheita extra e uma fazenda mais rápida, e regue as flores e as árvores frutíferas. Cada tarefa sobe o seu nível de ajudante do jardim.</li>
+        <li><strong>Asse e prepare pedidos:</strong> transforme ovos, leite, mel, maçãs e frutinhas em bolos, tortas, tortinhas e geleia que vendem por mais, e some a conta quando um amigo traz um pequeno pedido.</li>
+        <li><strong>Conte enquanto joga:</strong> cada ovo que você pega ou vende, e cada moeda que você ganha ou gasta, aparece como uma conta simples, como 3 + 2 = 5.</li>
+        <li><strong>Aprenda a guardar dinheiro:</strong> coloque moedas no seu cofrinho, veja ele crescer um pouco a cada dia e guarde para a coroa dourada.</li>
+        <li><strong>Construa a coroa dourada peça por peça:</strong> guardar moedas enche a coroa de ouro, e os amigos trazem as três joias dela.</li>
+        <li><strong>Uma brincadeira tranquila em cada estação:</strong> pescar (os peixes voltam para a água), pegar vaga-lumes (depois eles voam embora), a colheita de nozes e maçãs no outono e construir um forte de neve.</li>
+        <li><strong>Esconde-esconde com os amigos:</strong> a partir do seu quinto amigo, os amigos se escondem pelo jardim e brincam juntos, e quando você encontrar todos, os amigos dourados vêm mais vezes.</li>
+        <li><strong>Uma jornada longa e tranquila:</strong> jogue o ano todo ao longo de muitos dias, ou um jogo mais curto de uma só estação. Seu jardim é salvo enquanto você joga.</li>
+        <li><strong>Um jardim dos sonhos, se quiser:</strong> guarde moedas para um balanço, uma pontezinha, uma fonte, uma casa na árvore e mais. Seus amigos usam tudo, e quatro amigos secretos podem vir ver.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>No jardim</h2>
+      <div class="shots">
+        <img src="../images/pt/1-farm-market.jpg" alt="O jardim: a barraca da feira com amigos que vêm comprar, o galinheiro, a colmeia e a cabra" loading="lazy">
+        <img src="../images/pt/2-inventory.jpg" alt="Seus produtos: ovos, mel, maçãs e mais, com uma conta como 2 + 2 = 4" loading="lazy">
+        <img src="../images/pt/3-oven.jpg" alt="O forno: bolos de mel, tortas de maçã, tortinhas de frutinhas e geleias, cada um vale mais do que leva" loading="lazy">
+        <img src="../images/pt/4-crown-jar.jpg" alt="O cofrinho, guardando moedas para a coroa dourada" loading="lazy">
+      </div>
+    </section>
+
+    <section class="card links">
+      <h2>Para mães, pais e responsáveis</h2>
+      <p>Sem contas, sem chat e sem compras. Os anúncios vêm marcados com “Anúncio” e só passam quando a criança toca em um e confirma “Ver anúncio”, em troca de um pequeno presente no jogo: uma cesta de produtos para vender, algumas moedas, uma surpresa para o jardim, sementes ou comida.</p>
+      <a class="button" href="privacy-policy.html">Política de Privacidade</a>
+      <a class="button light" href="../app-ads.txt">app-ads.txt</a>
+    </section>
+
+    <footer>
+      <p>Esta página foi traduzida do inglês com a ajuda de IA.</p>
+      <p>&copy; 2026 Arnoob Land</p>
+    </footer>
+  </main>
+</body>
+</html>
