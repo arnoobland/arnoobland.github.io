@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arnoob Land</title>
-  <meta name="description" content="Arnoob Land: um jogo tranquilo de natureza para crianças. Ajude um coelhinho a transformar o jardim num lar de novo, faça amizade com 80 animais ao longo das estações, cuide de uma pequena fazenda e guarde moedas para a coroa dourada.">
+  <meta name="description" content="Arnoob Land: um jogo tranquilo de natureza. Ajude um coelhinho a transformar o jardim num lar de novo, faça amizade com 80 animais ao longo das estações, cuide de uma pequena fazenda e guarde moedas para a coroa dourada.">
   <meta property="og:title" content="Arnoob Land">
-  <meta property="og:description" content="Um jogo tranquilo de natureza para crianças: faça amizade com os animais ao longo das estações, cuide de uma pequena fazenda e aprenda a contar e a guardar dinheiro.">
+  <meta property="og:description" content="Um jogo tranquilo de natureza: faça amizade com os animais ao longo das estações, cuide de uma pequena fazenda e aprenda a contar e a guardar dinheiro.">
   <meta property="og:image" content="https://arnoobland.github.io/images/feature-graphic.jpg">
   <link rel="alternate" hreflang="ar" href="https://arnoobland.github.io/ar/">
   <link rel="alternate" hreflang="zh-Hans" href="https://arnoobland.github.io/zh/">
@@ -138,6 +138,9 @@
       text-decoration: none;
     }
     .button:hover { background: #7cb877; }
+    .get { margin: 0 0 14px; }
+    .tagline { margin-bottom: 6px; }
+    .badge { width: 220px; height: auto; vertical-align: middle; }
     .button.light {
       background: var(--paper);
       color: var(--ink);
@@ -173,7 +176,8 @@
     <header>
       <img class="logo" src="../images/logo.png" alt="O coelhinho de Arnoob Land com uma coroa dourada">
       <h1>Arnoob Land</h1>
-      <p class="tagline">Um jogo tranquilo de natureza para crianças</p>
+      <p class="tagline">Um jogo tranquilo de natureza</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-pt.png" alt="Disponível no Google Play" width="646" height="250"></a></p>
     </header>
 
     <section class="card">
@@ -185,7 +189,7 @@
         <li><strong>Quatro estações e 80 animais</strong> para fazer amizade, com animais dourados e momentos raros para descobrir.</li>
         <li><strong>Olhe a lua:</strong> noite após noite ela muda de lua nova para lua cheia e volta, e as corujas adoram as noites de lua cheia.</li>
         <li><strong>Tire fotos</strong> dos seus amigos animais para o seu álbum: cada foto vale uma moeda.</li>
-        <li><strong>Aprenda a cuidar dos amigos:</strong> repare no que cada animal precisa e construa a casa dele (um lago, uma pilha de troncos, um pé de frutinhas...) para os novos amigos chegarem mais cedo; realize os desejos deles, ajude dois amigos a brincar juntos, dê uma flor a um amigo e veja as amizades crescerem.</li>
+        <li><strong>Aprenda a cuidar dos amigos:</strong> repare no que cada animal precisa e construa a casa dele (um lago, uma pilha de troncos, um pé de frutinhas...) para os novos amigos chegarem mais cedo; coloque a comida favorita de cada um (o amigo que come ganha um coração), realize os desejos deles, ajude dois amigos a brincar juntos, dê uma flor a um amigo e veja as amizades crescerem.</li>
         <li><strong>Cuide de uma pequena fazenda:</strong> alimente as galinhas, cuide das abelhas e de uma cabra, colha maçãs, frutinhas e flores, e venda tudo na sua barraca movimentada da feira para os amigos que vêm comprar. O que você comprou pode ser vendido pela metade do preço, menos o lago, as plantas, as sementes e as árvores.</li>
         <li><strong>Seja ajudante do jardim:</strong> arranque o mato, junte as folhas e tire a neve para o monte de adubo, que dá uma colheita extra e uma fazenda mais rápida, e regue as flores e as árvores frutíferas. Cada tarefa sobe o seu nível de ajudante do jardim.</li>
         <li><strong>Asse e prepare pedidos:</strong> transforme ovos, leite, mel, maçãs e frutinhas em bolos, tortas, tortinhas e geleia que vendem por mais, e some a conta quando um amigo traz um pequeno pedido.</li>
@@ -196,6 +200,7 @@
         <li><strong>Esconde-esconde com os amigos:</strong> a partir do seu quinto amigo, os amigos se escondem pelo jardim e brincam juntos, e quando você encontrar todos, os amigos dourados vêm mais vezes.</li>
         <li><strong>Uma jornada longa e tranquila:</strong> jogue o ano todo ao longo de muitos dias, ou um jogo mais curto de uma só estação. Seu jardim é salvo enquanto você joga.</li>
         <li><strong>Um jardim dos sonhos, se quiser:</strong> guarde moedas para um balanço, uma pontezinha, uma fonte, uma casa na árvore e mais. Seus amigos usam tudo, e quatro amigos secretos podem vir ver.</li>
+        <li><strong>O Jardim perdido:</strong> depois de um ano inteiro, abre-se um caminho para um jardim onde quarenta animais que o mundo perdeu voltam a viver, dez em cada estação. Cultive as plantas que eles comiam, faça amizade, leve três com você, faça a Grande Árvore crescer e a coroa dourada será o grande final.</li>
       </ul>
     </section>
 
@@ -203,15 +208,16 @@
       <h2>No jardim</h2>
       <div class="shots">
         <img src="../images/pt/1-farm-market.jpg" alt="O jardim: a barraca da feira com amigos que vêm comprar, o galinheiro, a colmeia e a cabra" loading="lazy">
-        <img src="../images/pt/2-inventory.jpg" alt="Seus produtos: ovos, mel, maçãs e mais, com uma conta como 2 + 2 = 4" loading="lazy">
+        <img src="../images/pt/2-lost-garden.jpg" alt="O Jardim perdido: plantas perdidas e os animais que elas trazem de volta, com uma barraca de frutas silvestres" loading="lazy">
         <img src="../images/pt/3-oven.jpg" alt="O forno: bolos de mel, tortas de maçã, tortinhas de frutinhas e geleias, cada um vale mais do que leva" loading="lazy">
         <img src="../images/pt/4-crown-jar.jpg" alt="O cofrinho, guardando moedas para a coroa dourada" loading="lazy">
       </div>
     </section>
 
     <section class="card links">
-      <h2>Para mães, pais e responsáveis</h2>
-      <p>Sem contas, sem chat e sem compras. Os anúncios vêm marcados com “Anúncio” e só passam quando a criança toca em um e confirma “Ver anúncio”, em troca de um pequeno presente no jogo: uma cesta de produtos para vender, algumas moedas, uma surpresa para o jardim, sementes ou comida.</p>
+      <h2>Bom saber</h2>
+      <p>Sem contas, sem chat e sem compras. Os anúncios começam sem som. A maioria só passa quando o jogador toca em um botão marcado com “Anúncio” e confirma “Ver anúncio”, em troca de um pequeno presente no jogo: uma cesta de produtos para vender, algumas moedas, uma surpresa para o jardim, sementes ou comida. Quando uma estação termina, também pode aparecer um anúncio de imagem, no máximo a cada 20 minutos.</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-pt.png" alt="Disponível no Google Play" width="646" height="250" loading="lazy"></a></p>
       <a class="button" href="privacy-policy.html">Política de Privacidade</a>
       <a class="button light" href="../app-ads.txt">app-ads.txt</a>
     </section>
@@ -219,6 +225,7 @@
     <footer>
       <p>Esta página foi traduzida do inglês com a ajuda de IA.</p>
       <p>&copy; 2026 Arnoob Land</p>
+      <p lang="en">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </footer>
   </main>
 </body>

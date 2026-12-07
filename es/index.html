@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arnoob Land</title>
-  <meta name="description" content="Arnoob Land: un juego tranquilo de naturaleza para niños. Ayuda a un conejito a convertir el jardín en un hogar otra vez, hazte amigo de 80 animales a lo largo de las estaciones, cuida una pequeña granja y ahorra para la corona dorada.">
+  <meta name="description" content="Arnoob Land: un juego tranquilo de naturaleza. Ayuda a un conejito a convertir el jardín en un hogar otra vez, hazte amigo de 80 animales a lo largo de las estaciones, cuida una pequeña granja y ahorra para la corona dorada.">
   <meta property="og:title" content="Arnoob Land">
-  <meta property="og:description" content="Un juego tranquilo de naturaleza para niños: hazte amigo de los animales a lo largo de las estaciones, cuida una pequeña granja y aprende a contar y a ahorrar.">
+  <meta property="og:description" content="Un juego tranquilo de naturaleza: hazte amigo de los animales a lo largo de las estaciones, cuida una pequeña granja y aprende a contar y a ahorrar.">
   <meta property="og:image" content="https://arnoobland.github.io/images/feature-graphic.jpg">
   <link rel="alternate" hreflang="ar" href="https://arnoobland.github.io/ar/">
   <link rel="alternate" hreflang="zh-Hans" href="https://arnoobland.github.io/zh/">
@@ -138,6 +138,9 @@
       text-decoration: none;
     }
     .button:hover { background: #7cb877; }
+    .get { margin: 0 0 14px; }
+    .tagline { margin-bottom: 6px; }
+    .badge { width: 220px; height: auto; vertical-align: middle; }
     .button.light {
       background: var(--paper);
       color: var(--ink);
@@ -173,7 +176,8 @@
     <header>
       <img class="logo" src="../images/logo.png" alt="El conejito de Arnoob Land con una corona dorada">
       <h1>Arnoob Land</h1>
-      <p class="tagline">Un juego tranquilo de naturaleza para niños</p>
+      <p class="tagline">Un juego tranquilo de naturaleza</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="250"></a></p>
     </header>
 
     <section class="card">
@@ -185,7 +189,7 @@
         <li><strong>Cuatro estaciones y 80 animales</strong> de los que hacerte amigo, con animales dorados y momentos raros por descubrir.</li>
         <li><strong>Mira la luna:</strong> noche tras noche cambia de luna nueva a luna llena y vuelta a empezar, y a los búhos les encantan las noches de luna llena.</li>
         <li><strong>Haz fotos</strong> de tus amigos animales para tu álbum: cada foto te da una moneda.</li>
-        <li><strong>Aprende a cuidar de tus amigos:</strong> fíjate en lo que necesita cada animal y constrúyele su hogar (un estanque, una pila de troncos, un arbusto de bayas...) para que los nuevos amigos lleguen antes; cumple sus deseos, ayuda a dos amigos a jugar juntos, regala una flor a un amigo y mira cómo crecen las amistades.</li>
+        <li><strong>Aprende a cuidar de tus amigos:</strong> fíjate en lo que necesita cada animal y constrúyele su hogar (un estanque, una pila de troncos, un arbusto de bayas...) para que los nuevos amigos lleguen antes; pon la comida favorita de cada uno (el amigo que come gana un corazón), cumple sus deseos, ayuda a dos amigos a jugar juntos, regala una flor a un amigo y mira cómo crecen las amistades.</li>
         <li><strong>Cuida una pequeña granja:</strong> da de comer a las gallinas, cuida de las abejas y de una cabra, recoge manzanas, bayas y flores, y véndelas en tu animado puesto del mercado a los amigos que vienen a comprar. Lo que compraste se puede vender por la mitad de su precio, menos el estanque, las plantas, las semillas y los árboles.</li>
         <li><strong>Sé ayudante del jardín:</strong> arranca malas hierbas, rastrilla hojas y quita la nieve para el montón de compost, que da una cosecha extra y una granja más rápida, y riega las flores y los árboles frutales. Cada tarea sube tu nivel de ayudante del jardín.</li>
         <li><strong>Hornea y prepara pedidos:</strong> convierte huevos, leche, miel, manzanas y bayas en pasteles, tartas, tartaletas y mermelada que se venden por más, y suma la cuenta cuando un amigo trae un pequeño pedido.</li>
@@ -196,6 +200,7 @@
         <li><strong>Escondite con tus amigos:</strong> desde tu quinto amigo, tus amigos se esconden por el jardín y juegan juntos, y cuando los hayas encontrado a todos, los amigos dorados vienen más a menudo.</li>
         <li><strong>Un viaje largo y tranquilo:</strong> juega todo el año a lo largo de muchos días, o una partida más corta de una sola estación. Tu jardín se guarda mientras juegas.</li>
         <li><strong>Un jardín soñado, si quieres:</strong> ahorra para un columpio, un puentecito, una fuente, una casa en el árbol y más. Tus amigos los usan, y cuatro amigos secretos podrían venir a verlos.</li>
+        <li><strong>El Jardín perdido:</strong> tras un año entero, se abre un camino a un jardín donde vuelven a vivir cuarenta animales que el mundo perdió, diez cada estación. Cultiva las plantas que comían, hazte su amigo, lleva a tres contigo, haz crecer el Gran Árbol y la corona dorada será el gran final.</li>
       </ul>
     </section>
 
@@ -203,15 +208,16 @@
       <h2>En el jardín</h2>
       <div class="shots">
         <img src="../images/es/1-farm-market.jpg" alt="El jardín: el puesto del mercado con amigos que vienen a comprar, el gallinero, la colmena y la cabra" loading="lazy">
-        <img src="../images/es/2-inventory.jpg" alt="Tus productos: huevos, miel, manzanas y más, con una suma como 2 + 2 = 4" loading="lazy">
+        <img src="../images/es/2-lost-garden.jpg" alt="El Jardín perdido: plantas perdidas y los animales que traen de vuelta, con un puesto de fruta silvestre" loading="lazy">
         <img src="../images/es/3-oven.jpg" alt="El horno: pasteles de miel, tartas de manzana, tartaletas de bayas y mermeladas, cada uno vale más que sus ingredientes" loading="lazy">
         <img src="../images/es/4-crown-jar.jpg" alt="La alcancía, ahorrando para la corona dorada" loading="lazy">
       </div>
     </section>
 
     <section class="card links">
-      <h2>Para madres y padres</h2>
-      <p>Sin cuentas, sin chat y sin compras. Los anuncios llevan la etiqueta «Anuncio» y solo se reproducen cuando el niño o la niña toca uno y confirma «Ver anuncio», a cambio de un pequeño regalo en el juego: una cesta de productos para vender, unas monedas, una sorpresa para el jardín, semillas o comida.</p>
+      <h2>Para tener en cuenta</h2>
+      <p>Sin cuentas, sin chat y sin compras. Los anuncios empiezan sin sonido. La mayoría solo se reproducen cuando quien juega toca un botón con la etiqueta «Anuncio» y confirma «Ver anuncio», a cambio de un pequeño regalo en el juego: una cesta de productos para vender, unas monedas, una sorpresa para el jardín, semillas o comida. Al terminar una estación también puede aparecer un anuncio de imagen, como mucho cada 20 minutos.</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-es.png" alt="Disponible en Google Play" width="646" height="250" loading="lazy"></a></p>
       <a class="button" href="privacy-policy.html">Política de privacidad</a>
       <a class="button light" href="../app-ads.txt">app-ads.txt</a>
     </section>
@@ -219,6 +225,7 @@
     <footer>
       <p>Esta página se tradujo del inglés con ayuda de la IA.</p>
       <p>&copy; 2026 Arnoob Land</p>
+      <p lang="en">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </footer>
   </main>
 </body>

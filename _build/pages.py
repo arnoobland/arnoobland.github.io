@@ -20,6 +20,7 @@ from texts import LANGS, T  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://arnoobland.github.io/"
+PLAY = "https://play.google.com/store/apps/details?id=com.arnoobland"
 
 STYLE = """
     :root {
@@ -140,6 +141,9 @@ STYLE = """
       text-decoration: none;
     }
     .button:hover { background: #7cb877; }
+    .get { margin: 0 0 14px; }
+    .tagline { margin-bottom: 6px; }
+    .badge { width: 220px; height: auto; vertical-align: middle; }
     .button.light {
       background: var(--paper);
       color: var(--ink);
@@ -185,7 +189,7 @@ POLICY_STYLE = """
     }
 """
 
-SHOTS = ["1-farm-market", "2-inventory", "3-oven", "4-crown-jar"]
+SHOTS = ["1-farm-market", "2-lost-garden", "3-oven", "4-crown-jar"]
 
 
 def e(s):
@@ -252,6 +256,7 @@ def index(code):
             '      <img class="logo" src="%simages/logo.png" alt="%s">' % (up, a(t["logoalt"])),
             '      <h1>Arnoob Land</h1>',
             '      <p class="tagline">%s</p>' % e(t["tagline"]),
+            '      <p class="get"><a href="%s"><img class="badge" src="%simages/badges/google-play-%s.png" alt="%s" width="646" height="250"></a></p>' % (PLAY, up, code, a(t["getit"])),
             '    </header>',
             '',
             '    <section class="card">',
@@ -270,13 +275,15 @@ def index(code):
             '    <section class="card links">',
             '      <h2>%s</h2>' % e(t["parentstitle"]),
             '      <p>%s</p>' % e(t["parents"]),
+            '      <p class="get"><a href="%s"><img class="badge" src="%simages/badges/google-play-%s.png" alt="%s" width="646" height="250" loading="lazy"></a></p>' % (PLAY, up, code, a(t["getit"])),
             '      <a class="button" href="privacy-policy.html">%s</a>' % e(t["privacy"]),
             '      <a class="button light" href="%sapp-ads.txt">app-ads.txt</a>' % up,
             '    </section>', '',
             '    <footer>']
     if code != "en":
         out.append('      <p>%s</p>' % e(t["ainote"]))
-    out += ['      <p>&copy; 2026 Arnoob Land</p>', '    </footer>', '  </main>', '</body>', '</html>', '']
+    out += ['      <p>&copy; 2026 Arnoob Land</p>',
+            '      <p lang="en">Google Play and the Google Play logo are trademarks of Google LLC.</p>', '    </footer>', '  </main>', '</body>', '</html>', '']
     return "\n".join(out)
 
 

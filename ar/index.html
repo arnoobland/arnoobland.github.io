@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arnoob Land</title>
-  <meta name="description" content="Arnoob Land: لعبة طبيعة هادئة للأطفال. ساعد أرنبًا صغيرًا ليجعل الحديقة بيتًا من جديد، وصادِق ٨٠ حيوانًا عبر الفصول، وأدِر مزرعة صغيرة، وادّخر لتشتري التاج الذهبي.">
+  <meta name="description" content="Arnoob Land: لعبة طبيعة هادئة. ساعد أرنبًا صغيرًا ليجعل الحديقة بيتًا من جديد، وصادِق ٨٠ حيوانًا عبر الفصول، وأدِر مزرعة صغيرة، وادّخر لتشتري التاج الذهبي.">
   <meta property="og:title" content="Arnoob Land">
-  <meta property="og:description" content="لعبة طبيعة هادئة للأطفال: صادِق الحيوانات عبر الفصول، وأدِر مزرعة صغيرة، وتعلّم الحساب والادّخار.">
+  <meta property="og:description" content="لعبة طبيعة هادئة: صادِق الحيوانات عبر الفصول، وأدِر مزرعة صغيرة، وتعلّم الحساب والادّخار.">
   <meta property="og:image" content="https://arnoobland.github.io/images/feature-graphic.jpg">
   <link rel="alternate" hreflang="ar" href="https://arnoobland.github.io/ar/">
   <link rel="alternate" hreflang="zh-Hans" href="https://arnoobland.github.io/zh/">
@@ -138,6 +138,9 @@
       text-decoration: none;
     }
     .button:hover { background: #7cb877; }
+    .get { margin: 0 0 14px; }
+    .tagline { margin-bottom: 6px; }
+    .badge { width: 220px; height: auto; vertical-align: middle; }
     .button.light {
       background: var(--paper);
       color: var(--ink);
@@ -173,7 +176,8 @@
     <header>
       <img class="logo" src="../images/logo.png" alt="أرنب Arnoob Land يلبس تاجًا ذهبيًا">
       <h1>Arnoob Land</h1>
-      <p class="tagline">لعبة طبيعة هادئة للأطفال</p>
+      <p class="tagline">لعبة طبيعة هادئة</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-ar.png" alt="حمّلها من Google Play" width="646" height="250"></a></p>
     </header>
 
     <section class="card">
@@ -185,7 +189,7 @@
         <li><strong>أربعة فصول و٨٠ حيوانًا</strong> تصادقها، مع حيوانات ذهبية ولحظات نادرة تكتشفها.</li>
         <li><strong>راقب القمر:</strong> ليلةً بعد ليلة يتغيّر من هلال صغير إلى بدر ثم يعود، والبوم يحب ليالي البدر.</li>
         <li><strong>التقط الصور</strong> لأصدقائك من الحيوانات في ألبومك: كل صورة تكسبك عملة.</li>
-        <li><strong>تعلّم كيف ترعى أصدقاءك:</strong> لاحظ ما يحتاجه كل حيوان وابنِ له بيته (بركة، كومة جذوع، شجيرة توت...) فيأتي الأصدقاء الجدد أسرع، وحقّق أمنياتهم، وساعد صديقين على اللعب معًا، وأهدِ صديقًا زهرة، وشاهد الصداقات تكبر.</li>
+        <li><strong>تعلّم كيف ترعى أصدقاءك:</strong> لاحظ ما يحتاجه كل حيوان وابنِ له بيته (بركة، كومة جذوع، شجيرة توت...) فيأتي الأصدقاء الجدد أسرع، وضع لكل صديق طعامه المفضل فيكسب قلبًا حين يأكله، وحقّق أمنياتهم، وساعد صديقين على اللعب معًا، وأهدِ صديقًا زهرة، وشاهد الصداقات تكبر.</li>
         <li><strong>أدِر مزرعة صغيرة:</strong> أطعم الدجاج، واعتنِ بالنحل والعنزة، واقطف التفاح والتوت والزهور، وبِعها في كشكك المزدحم للأصدقاء الذين يأتون للشراء. ما اشتريته يُباع بنصف ثمنه، إلا البركة والنباتات والبذور والأشجار.</li>
         <li><strong>كن مساعد الحديقة:</strong> اقتلع الأعشاب، واجمع الأوراق، وأزل الثلج لكومة السماد، فتعطيك محصولًا إضافيًا ومزرعة أسرع، واسقِ الزهور وأشجار الفاكهة. كل عمل ترفع به مستواك كمساعد للحديقة.</li>
         <li><strong>اخبز وجهّز الطلبيات:</strong> حوّل البيض والحليب والعسل والتفاح والتوت إلى كعك وفطائر وتارت ومربى تُباع بسعر أعلى، واجمع الحساب عندما يحضر صديق طلبية صغيرة.</li>
@@ -196,6 +200,7 @@
         <li><strong>الغمّيضة مع الأصدقاء:</strong> من صديقك الخامس يختبئ الأصدقاء في أنحاء الحديقة ويلعبون معًا، وعندما تجدهم كلهم يزورك الأصدقاء الذهبيون أكثر.</li>
         <li><strong>رحلة طويلة وهادئة:</strong> العب السنة كلها على مدى أيام كثيرة، أو لعبة أقصر في فصل واحد. تُحفظ حديقتك وأنت تلعب.</li>
         <li><strong>حديقة أحلام، إن شئت:</strong> ادّخر لأرجوحة، وجسر صغير، ونافورة، وبيت فوق الشجرة، وغيرها. يستعملها أصدقاؤك، وقد يأتي أربعة أصدقاء سريّون لرؤيتها.</li>
+        <li><strong>الحديقة المفقودة:</strong> بعد سنة كاملة ينفتح طريق إلى حديقة يعيش فيها من جديد أربعون حيوانًا فقدها العالم، عشرة في كل فصل. ازرع النباتات التي كانت تأكلها، وصادقها، وخذ ثلاثة منها معك، وأنمِ الشجرة العظيمة، ويكون التاج الذهبي الختام الكبير.</li>
       </ul>
     </section>
 
@@ -203,15 +208,16 @@
       <h2>في الحديقة</h2>
       <div class="shots">
         <img src="../images/ar/1-farm-market.jpg" alt="الحديقة: كشك السوق والأصدقاء يأتون للشراء، وبيت الدجاج، وخلية النحل، والعنزة" loading="lazy">
-        <img src="../images/ar/2-inventory.jpg" alt="بضائعك: بيض وعسل وتفاح وغيرها، مع حساب مثل ٢ + ٢ = ٤" loading="lazy">
+        <img src="../images/ar/2-lost-garden.jpg" alt="الحديقة المفقودة: نباتات مفقودة والحيوانات التي تعيدها، مع كشك للفاكهة البرية" loading="lazy">
         <img src="../images/ar/3-oven.jpg" alt="الفرن: كعك العسل وفطائر التفاح وتارت التوت ومربى التوت والتفاح، كلٌّ منها يساوي أكثر من مكوّناته" loading="lazy">
         <img src="../images/ar/4-crown-jar.jpg" alt="الحصّالة، والادّخار للتاج الذهبي" loading="lazy">
       </div>
     </section>
 
     <section class="card links">
-      <h2>لأولياء الأمور</h2>
-      <p>لا حسابات، ولا محادثة، ولا مشتريات. على كل إعلان كلمة «إعلان»، ولا يُعرض إلا عندما يلمسه اللاعب ثم يؤكد «شاهد الإعلان»، مقابل هدية صغيرة في اللعبة: سلة بضائع للبيع، أو بعض العملات، أو مفاجأة للحديقة، أو بذور، أو طعام للحيوانات.</p>
+      <h2>من المفيد أن تعرف</h2>
+      <p>لا حسابات، ولا محادثة، ولا مشتريات. تبدأ الإعلانات بلا صوت. أغلبها لا يُعرض إلا عندما يلمس اللاعب زرًا عليه كلمة «إعلان» ثم يؤكد «شاهد الإعلان»، مقابل هدية صغيرة في اللعبة: سلة بضائع للبيع، أو بعض العملات، أو مفاجأة للحديقة، أو بذور، أو طعام للحيوانات. وقد يظهر أيضًا إعلان بصورة عند انتهاء فصل، مرة واحدة على الأكثر كل عشرين دقيقة.</p>
+      <p class="get"><a href="https://play.google.com/store/apps/details?id=com.arnoobland"><img class="badge" src="../images/badges/google-play-ar.png" alt="حمّلها من Google Play" width="646" height="250" loading="lazy"></a></p>
       <a class="button" href="privacy-policy.html">سياسة الخصوصية</a>
       <a class="button light" href="../app-ads.txt">app-ads.txt</a>
     </section>
@@ -219,6 +225,7 @@
     <footer>
       <p>تُرجمت هذه الصفحة من الإنجليزية بمساعدة الذكاء الاصطناعي.</p>
       <p>&copy; 2026 Arnoob Land</p>
+      <p lang="en">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </footer>
   </main>
 </body>
